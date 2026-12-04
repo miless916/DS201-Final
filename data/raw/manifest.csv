@@ -1,0 +1,12 @@
+file,source,series_id,description,frequency,role,status,first_date,last_date,rows,run_time
+sp500_daily.csv,Yahoo Finance,^GSPC,"S&P 500 index, daily prices",daily,target + feature,downloaded,1985-01-02,2026-12-04,10563,2026-12-04 23:19 UTC
+T10Y3M.csv,FRED,T10Y3M,10-year minus 3-month Treasury spread (pct. points),daily,feature,downloaded,1985-01-02,2026-12-04,10485,2026-12-04 23:19 UTC
+BAA10Y.csv,FRED,BAA10Y,Moody's Baa corporate yield minus 10-year Treasury (pct. points),daily,feature,downloaded,1986-01-02,2026-12-03,10230,2026-12-04 23:19 UTC
+UNRATE.csv,FRED,UNRATE,Unemployment rate (%),monthly,feature,downloaded,1985-01-01,2026-11-01,502,2026-12-04 23:19 UTC
+ICSA.csv,FRED,ICSA,Initial jobless claims (SA),weekly,feature,downloaded,1985-01-05,2026-11-28,2187,2026-12-04 23:19 UTC
+FEDFUNDS.csv,FRED,FEDFUNDS,Effective federal funds rate (%),monthly,feature,downloaded,1985-01-01,2026-11-01,503,2026-12-04 23:19 UTC
+CPIAUCSL.csv,FRED,CPIAUCSL,"CPI, all urban consumers (index, SA)",monthly,feature,downloaded,1985-01-01,2026-10-01,501,2026-12-04 23:19 UTC
+NFCI.csv,FRED,NFCI,Chicago Fed National Financial Conditions Index,weekly,feature,downloaded,1985-01-04,2026-11-27,2187,2026-12-04 23:19 UTC
+VIXCLS.csv,FRED,VIXCLS,CBOE VIX (starts 1990; optional feature),daily,feature,downloaded,1990-01-02,2026-12-03,9331,2026-12-04 23:19 UTC
+USREC.csv,FRED,USREC,NBER recession indicator (1 = recession),monthly,eda,downloaded,1985-01-01,2026-11-01,503,2026-12-04 23:19 UTC
+insider_monthly.csv,SEC EDGAR,Form 4 (codes P/S),"Market-wide insider open-market purchases and sales, by filing month",monthly,feature (2006 on),downloaded,2006-01-31,2026-09-30,249,2026-12-04 23:19 UTC

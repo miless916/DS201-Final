@@ -1,0 +1,38 @@
+{
+  "model": "Logistic regression",
+  "target": "dd_6m: S&P 500 falls 10%+ below the month-end close within 6 months",
+  "features": [
+    "sp500_ret_12m",
+    "sp500_vol_3m",
+    "term_spread",
+    "credit_spread",
+    "nfci",
+    "claims_vs_12m_low",
+    "unrate",
+    "sahm_gap",
+    "inflation_yoy",
+    "fedfunds",
+    "fedfunds_chg_12m",
+    "term_spread_lag12"
+  ],
+  "training_months": "1986-03 to 2026-05 (COVID window excluded)",
+  "risk_levels": {
+    "Normal": "<= 0.206",
+    "Elevated": "> 0.206",
+    "High": "> 0.316 (average + 1 SD of the estimated probability, training months)"
+  },
+  "test_performance_2010_2026": {
+    "ROC-AUC": 0.573,
+    "PR-AUC": 0.27,
+    "share_labeled_1": 0.218
+  },
+  "probability_note": "Model scores use balanced class weights; estimated probability = prior-corrected score.",
+  "base_rate": 0.217,
+  "latest_forecast": {
+    "month": "2026-11",
+    "estimated_probability": 0.259,
+    "risk_level": "Elevated"
+  },
+  "intended_use": "A monthly risk signal for long-term investors, not a market-timing tool.",
+  "created": "2026-12-04"
+}

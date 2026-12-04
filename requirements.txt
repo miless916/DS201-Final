@@ -1,0 +1,6 @@
+pandas>=2.2
+yfinance>=0.2.40
+numpy
+matplotlib
+seaborn
+scikit-learn
