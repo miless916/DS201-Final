@@ -2,7 +2,7 @@
 
 **Predicting 10%+ S&P 500 declines with macroeconomic, financial-market and insider-trading data**
 
-DS 201 Final Project · Lafayette College · **[Your full name]**
+DS 201 Final Project · Lafayette College · Miles Nienstadt
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/miless916/DS201-Final/blob/main/drawdown_tutorial.ipynb)
 
