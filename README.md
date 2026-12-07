@@ -10,8 +10,8 @@ DS 201 Final Project · Lafayette College · Miles Nienstadt
 |---|---|
 | 📓 **Tutorial notebook** | [`drawdown_tutorial.ipynb`](drawdown_tutorial.ipynb) |
 | ☁️ **Run it in the cloud** | [Open in Google Colab](https://colab.research.google.com/github/miless916/DS201-Final/blob/main/drawdown_tutorial.ipynb) |
-| 🎥 **Tutorial video** | [https://youtu.be/i-vcGxvWxEo?si=9jgeUlLy690d3cA3](#) |
-| 🎤 **Presentation video** |[https://youtu.be/77_t-ApU3-8](#) |
+| 🎥 **Tutorial video** | [https://youtu.be/i-vcGxvWxEo?si=9jgeUlLy690d3cA3] |
+| 🎤 **Presentation video** |[https://youtu.be/77_t-ApU3-8] |
 | 🌐 **Project page** | [miless916.github.io/DS201-Final](https://miless916.github.io/DS201-Final/) |
 
 ---
